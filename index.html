@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="vibrant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PTE Academic 2026 Mastery</title>
+    <meta
+      name="description"
+      content="Interactive study guide, exam architecture dashboard, and score diagnostic tracker for the PTE Academic 2026 test format."
+    />
+    <meta property="og:title" content="PTE Academic 2026 Mastery" />
+    <meta
+      property="og:description"
+      content="Interactive study guide, exam architecture dashboard, and score diagnostic tracker for the PTE Academic 2026 test format."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var valid = { vibrant: 1, 'vibrant-dark': 1, light: 1, calm: 1 };
+          var theme = localStorage.getItem('pte_academic_2026_theme_v2');
+          if (theme === 'forest') theme = 'calm';
+          if (theme === 'dark') theme = 'vibrant-dark';
+          if (!theme || !valid[theme]) {
+            var raw = localStorage.getItem('pte_academic_2026_mastery_v1');
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              if (parsed && parsed.theme) {
+                if (valid[parsed.theme]) theme = parsed.theme;
+                else if (parsed.theme === 'dark') theme = 'vibrant-dark';
+                else if (parsed.theme === 'forest') theme = 'calm';
+              }
+            }
+          }
+          if (!theme || !valid[theme]) theme = 'vibrant';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.classList.toggle('dark', theme === 'vibrant-dark');
+        } catch (e) {
+          document.documentElement.dataset.theme = 'vibrant';
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-DUAVmWed.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CtExCmo4.css">
+  <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1d4ed8"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js")}</script></head>
+  <body class="bg-canvas text-slate-100 antialiased selection:bg-teal-400/25 selection:text-teal-200">
+    <div id="root"></div>
+  </body>
+</html>
