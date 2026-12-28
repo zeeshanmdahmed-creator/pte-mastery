@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PTE Listening — Original Practice Set 1 — ScoreCraft Academy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(1000px 480px at 88% -10%,rgba(201,162,39,.2),transparent 60%),#f7f3ea;color:#14213a}
+header{background:linear-gradient(125deg,#0b1f3a,#173a6b 62%,#7a5b08);color:#fff;padding:38px 20px 30px;text-align:center;border-bottom:3px solid #c9a227}
+header h1{margin:0 0 8px;font-size:clamp(26px,5vw,42px)}header p{margin:4px 0;color:#e6edf7;font-family:system-ui,sans-serif}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(243,214,124,.55);color:#f3d67c;border-radius:999px;padding:5px 14px;font-family:system-ui,sans-serif;font-size:13px;font-weight:700;margin:4px}
+main{max-width:880px;margin:0 auto;padding:22px 16px 60px}
+.player{position:sticky;top:10px;z-index:5;background:rgba(11,31,58,.96);border:1px solid #c9a227;border-radius:18px;padding:16px 18px;box-shadow:0 18px 40px -18px rgba(11,31,58,.6);color:#fff;font-family:system-ui,sans-serif}
+.player audio{width:100%;margin-top:8px}.timer{font-weight:800;color:#f3d67c}
+.card{background:#fffdf7;border:1px solid #e5d9bd;border-top:3px solid #c9a227;border-radius:18px;padding:24px;margin:20px 0;box-shadow:0 14px 34px -20px rgba(11,31,58,.4)}
+.card h2{margin-top:0;color:#0b1f3a}.inst{font-family:system-ui,sans-serif;color:#5b6b84;font-style:italic}
+.q{padding:14px 0;border-bottom:1px dashed #e0d3ae}.q:last-child{border-bottom:none}
+.q p{font-size:17px;line-height:1.55;margin:0 0 8px}
+.ans{width:min(420px,100%);padding:11px 14px;border:1.5px solid #cbbd93;border-radius:12px;font-size:16px;background:#fff}
+.ans:focus{outline:2px solid rgba(201,162,39,.7)}
+.opt{display:block;font-family:system-ui,sans-serif;padding:9px 12px;margin:6px 0;border:1px solid #e5d9bd;border-radius:12px;cursor:pointer;background:#fff}
+.opt:hover{background:#faf3dd}
+.fb{font-family:system-ui,sans-serif;font-size:14px;font-weight:700}
+.right{background:#eaf7ee!important}.wrong{background:#fdecec!important}
+.btn{display:block;width:100%;padding:16px;border:none;border-radius:999px;background:linear-gradient(135deg,#e7c65a,#b8860b);color:#0b1f3a;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 14px 28px -12px rgba(122,91,8,.7)}
+.btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+#result{display:none;text-align:center}#result .big{font-size:44px;font-weight:800;color:#0b1f3a}
+details{background:#fffdf7;border:1px solid #e5d9bd;border-radius:18px;padding:18px 22px;margin-top:20px}
+pre{white-space:pre-wrap;font-family:Georgia,serif;line-height:1.65;font-size:15px}
+footer{text-align:center;font-family:system-ui,sans-serif;color:#5b6b84;padding:24px;font-size:14px}
+</style></head><body>
+<header><div class="badge">ScoreCraft Academy · Original Material</div>
+<h1>PTE Listening — Original Practice Set 1</h1><p>8 task types · exam-style audio · ScoreCraft Academy</p>
+<p><span class="badge">🎧 Play the audio ONCE, like the real exam</span><span class="badge">✍️ Answer as you listen</span><span class="badge">🔒 Answers not on Google — written by ScoreCraft</span></p></header>
+<main>
+<div class="player"><b>🎧 Test audio</b> · <span class="timer" id="timer">00:00</span> <span style="opacity:.8">— read the questions first, then press play. Wax on, wax off: listen, predict, write.</span>
+<audio id="aud" controls preload="metadata" src="listening-audio.mp3"></audio></div>
+<section class="card"><h2>Task 1 — Summarize Spoken Text</h2><p class="inst">Listen to the seed banks lecture (first recording). Write a 50–70 word summary in the box — check it against the model in the transcript after submitting.</p><div class="q" id="wrap1"><p><b>1.</b> Your summary (50–70 words):</p><input class="ans" id="q1" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb1"></p></div></section><section class="card"><h2>Task 2 — Multiple Choice, Multiple Answers</h2><p class="inst">Repair café: which benefits are mentioned? Type the letters, e.g. A C E. Negative marking in the real test — only choose what you are sure of.</p><div class="q" id="wrap2"><p><b>2.</b> Benefits mentioned (letters):</p><input class="ans" id="q2" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb2"></p></div></section><section class="card"><h2>Task 3 — Fill in the Blanks</h2><p class="inst">Museum photographs: type the exact missing word. Spelling counts.</p><div class="q" id="wrap3"><p><b>3.</b> (1) ______ images were placed in acid-free sleeves before scanning.</p><input class="ans" id="q3" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb3"></p></div><div class="q" id="wrap4"><p><b>4.</b> High (2) ______ encourages mould to grow on paper.</p><input class="ans" id="q4" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb4"></p></div><div class="q" id="wrap5"><p><b>5.</b> Each file is linked to a (3) ______ record.</p><input class="ans" id="q5" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb5"></p></div><div class="q" id="wrap6"><p><b>6.</b> (4) ______ help to transcribe the handwritten notes.</p><input class="ans" id="q6" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb6"></p></div><div class="q" id="wrap7"><p><b>7.</b> The (5) ______ files are backed up in two separate locations.</p><input class="ans" id="q7" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb7"></p></div></section><section class="card"><h2>Task 4 — Highlight Correct Summary</h2><p class="inst">Oyster reefs: choose the best summary.</p><div class="q" id="wrap8"><p><b>8.</b> Best summary:</p><label class="opt"><input type="radio" name="q8" value="A Volunteers restored a reef that protects the town from major storms and oysters are harvested and sold"> A Volunteers restored a reef that protects the town from major storms and oysters are harvested and sold</label><label class="opt"><input type="radio" name="q8" value="B A restored reef slows small waves, shelters young sea life and slightly clears water, but cannot stop major storms and works best where water quality is protected"> B A restored reef slows small waves, shelters young sea life and slightly clears water, but cannot stop major storms and works best where water quality is protected</label><label class="opt"><input type="radio" name="q8" value="C The project failed because farm pollution killed the oysters and the town abandoned the bay"> C The project failed because farm pollution killed the oysters and the town abandoned the bay</label><label class="opt"><input type="radio" name="q8" value="D Reefs should be built everywhere as the cheapest way to prevent all coastal flooding"> D Reefs should be built everywhere as the cheapest way to prevent all coastal flooding</label><p class="fb" id="fb8"></p></div></section><section class="card"><h2>Task 5 — Multiple Choice, Single Answer</h2><p class="inst">Library fines.</p><div class="q" id="wrap9"><p><b>9.</b> Main reason the library abolished overdue fines?</p><label class="opt"><input type="radio" name="q9" value="A The fines raised too much money"> A The fines raised too much money</label><label class="opt"><input type="radio" name="q9" value="B The fines were keeping readers away"> B The fines were keeping readers away</label><label class="opt"><input type="radio" name="q9" value="C Staff wanted to stop reminder letters"> C Staff wanted to stop reminder letters</label><label class="opt"><input type="radio" name="q9" value="D Borrowers had stopped returning books"> D Borrowers had stopped returning books</label><p class="fb" id="fb9"></p></div></section><section class="card"><h2>Task 6 — Select Missing Word</h2><p class="inst">Bicycle chain: last word replaced by a beep.</p><div class="q" id="wrap10"><p><b>10.</b> …the chain will shift smoothly and wear out much more ______</p><label class="opt"><input type="radio" name="q10" value="A slowly"> A slowly</label><label class="opt"><input type="radio" name="q10" value="B loudly"> B loudly</label><label class="opt"><input type="radio" name="q10" value="C brightly"> C brightly</label><label class="opt"><input type="radio" name="q10" value="D suddenly"> D suddenly</label><p class="fb" id="fb10"></p></div></section><section class="card"><h2>Task 7 — Highlight Incorrect Words</h2><p class="inst">Observatory transcript contains 5 wrong words: wet, high, bright, hospital, sunrise. Type the 5 words you actually heard, in order.</p><div class="q" id="wrap11"><p><b>11.</b> The 5 spoken words, in order:</p><input class="ans" id="q11" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb11"></p></div></section><section class="card"><h2>Task 8 — Write From Dictation</h2><p class="inst">Type each sentence exactly as you hear it. Every correct word form earns a mark.</p><div class="q" id="wrap12"><p><b>12.</b> Dictation 1:</p><input class="ans" id="q12" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb12"></p></div><div class="q" id="wrap13"><p><b>13.</b> Dictation 2:</p><input class="ans" id="q13" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb13"></p></div><div class="q" id="wrap14"><p><b>14.</b> Dictation 3:</p><input class="ans" id="q14" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb14"></p></div><div class="q" id="wrap15"><p><b>15.</b> Dictation 4:</p><input class="ans" id="q15" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb15"></p></div><div class="q" id="wrap16"><p><b>16.</b> Dictation 5:</p><input class="ans" id="q16" autocomplete="off" placeholder="Your answer"><p class="fb" id="fb16"></p></div></section>
+<button class="btn" onclick="submitTest()">Submit &amp; See My Score →</button>
+<section class="card" id="result"><div class="big" id="score"></div><p id="band"></p>
+<p style="font-family:system-ui,sans-serif">Check every wrong answer in the transcript below. One spelling mistake = one mark gone. Free assessment &amp; fees: ask on WhatsApp.</p></section>
+<details id="transcriptBox" style="display:none"><summary><b>📜 Full transcript + answer key</b> (opens after submit)</summary><pre># ScoreCraft PTE Listening — Original Practice Set 1: Transcripts
+
+Teacher copy. Do not show students before they attempt the tasks.
+Speaker labels match `script.txt`, which is the TTS-ready version.
+
+## Task 1 — Summarize Spoken Text: Seed banks
+
+**Lecturer:** Good morning. Today we are looking at seed banks, and why they
+matter even when farmers have stopped growing older crop varieties. A seed
+bank is not simply a warehouse. Seeds are collected from wild plants and
+traditional varieties, then cleaned, dried, sealed in packets, and stored in
+cold rooms. Those cold, dry conditions slow down ageing, so many seeds can
+remain alive for decades. Why keep a variety that nobody plants today?
+First, it may carry resistance to a disease that later attacks a modern
+crop. Second, as the climate changes, breeders may need traits such as
+tolerance of drought or salty soil, and an old variety may already have
+them. Third, some varieties are tied to local foods and farming knowledge,
+so losing them means losing part of a community&#x27;s heritage. But storage
+alone is not enough. Staff must test samples regularly to check that they
+still germinate. When germination falls, the seeds are grown out to produce
+fresh stock, carefully, so that varieties do not mix. Duplicate packets are
+also kept at a second site, in case of fire or power failure. So a seed bank
+is a form of insurance, but only if the collection is actively maintained.
+
+## Task 2 — Multiple Choice, Multiple Answers: Repair café
+
+**Woman:** Our repair café meets in the community hall on the first Saturday
+of each month. People bring lamps, bicycles, torn jackets, even old radios.
+
+**Man:** And do your volunteers fix everything on the spot?
+
+**Woman:** Not everything. Sometimes a part has to be ordered, so the visitor
+takes the item home and returns next month. We also cannot promise a
+professional repair, and visitors pay for any new parts themselves.
+
+**Man:** So what do people actually get from coming?
+
+**Woman:** Three things, mainly. First, many items stay in use for longer
+instead of being thrown away. Second, visitors sit beside the volunteer and
+learn simple skills, like replacing a plug or patching a seam, so they feel
+more confident trying at home. Third, it is social. Neighbours who would
+never normally meet end up talking over a broken toaster.
+
+**Man:** It sounds less like a workshop and more like a meeting place.
+
+**Woman:** Exactly. The repair matters, but the learning and the company
+matter just as much.
+
+## Task 3 — Fill in the Blanks: Museum photographs
+
+**Woman:** When the city museum began digitising its photograph collection,
+staff first checked each print for tears and fading. Fragile images were
+placed in acid-free sleeves before scanning. The storage room is kept cool,
+because high humidity encourages mould to grow on paper. After scanning,
+each file is linked to a catalogue record describing the people, place, and
+date shown. Volunteers help to transcribe the handwritten notes on the back
+of each photograph, although a curator checks any uncertain names. Finally,
+low-resolution copies are published online for the public, while the master
+files are backed up in two separate locations.
+
+## Task 4 — Highlight Correct Summary: Oyster reefs
+
+**Woman:** Three years ago, volunteers in a small coastal town began
+restoring oyster reefs in their bay. They placed limestone blocks on the
+seabed, and young oysters soon attached themselves to the hard surface. As
+the reef grew, it began to slow down small waves before they reached the
+shore, and the gaps between the shells gave shelter to young fish and
+crabs. Oysters also feed by filtering the water, so the bay became slightly
+clearer. The project team is careful not to overstate the results. The reef
+cannot stop a major storm, and nobody is harvesting the oysters to sell.
+Survival has been best where the water is clean, which is why the town has
+also worked to reduce pollution running off nearby farms. The lesson is
+modest but encouraging: a living reef can bring several local benefits,
+provided the surrounding water quality is protected.
+
+## Task 5 — Multiple Choice, Single Answer: Library fines
+
+**Woman:** People often ask why our library abolished overdue fines. The
+honest answer is that the fines were doing more harm than good. They raised
+very little money, barely enough to cover the cost of sending reminder
+letters. What they did do was keep people away. Parents told us they were
+embarrassed to bring children back after a book was returned late, and some
+borrowers simply stopped visiting altogether. Since we removed the fines,
+more families have returned, borrowing has risen, and, perhaps surprisingly,
+most books still come back on time. We still send reminders, and borrowers
+must pay if a book is lost. But a small fine for being a few days late was
+punishing exactly the readers we most wanted to welcome.
+
+## Task 6 — Select Missing Word: Bicycle chain
+
+**Man:** Looking after a bicycle chain takes only a few minutes, but the
+order matters. First, wipe the chain with a dry cloth to remove grit,
+because dirt mixed with oil becomes a paste that grinds the metal. Then
+apply one small drop of lubricant to each link while turning the pedals
+slowly backwards. After a minute, wipe off the excess. This step is the one
+people skip, yet extra oil attracts dust from the road. Too little
+lubricant is also a problem, since a dry chain squeaks and stretches faster.
+Get the balance right, and the chain will shift smoothly and wear out much
+more **[beep — missing word: slowly]**.
+
+## Task 7 — Highlight Incorrect Words: Observatory
+
+Spoken version (the student transcript in `questions.md` alters five words:
+wet, high, bright, hospital, sunrise):
+
+**Lecturer:** The new observatory was built on a dry plateau, because clear
+skies and low humidity give astronomers more usable nights each year. Its
+main telescope can track faint objects that are invisible to the naked eye,
+while a smaller instrument is reserved for school visits. To protect
+observations, nearby towns have agreed to shield their street lights and
+switch off decorative lighting after midnight.
+
+## Task 8 — Write From Dictation
+
+1. **Woman:** The library will extend its opening hours during the
+   examination period.
+2. **Man:** Students must submit the final assignment before noon on Friday.
+3. **Woman:** The new laboratory contains equipment for measuring air quality
+   in classrooms.
+4. **Man:** Regular exercise can improve concentration as well as physical
+   health.
+5. **Woman:** The researchers recorded changes in temperature across three
+   coastal regions.
+# ScoreCraft PTE Listening — Original Practice Set 1: Answers with Evidence
+
+Every answer below is tied to the exact words spoken in `script.txt`
+(full text in `transcript.md`).
+
+## Task 1 — Summarize Spoken Text (seed banks)
+
+**Key points a good summary must cover**
+
+1. Seeds from wild plants and traditional varieties are cleaned, dried,
+   sealed and stored cold, so they stay alive for decades.
+   Evidence: *&quot;cleaned, dried, sealed in packets, and stored in cold rooms&quot;*
+   and *&quot;many seeds can remain alive for decades.&quot;*
+2. Old varieties are worth keeping for disease resistance, climate traits
+   (drought / salty soil) and local heritage.
+   Evidence: *&quot;it may carry resistance to a disease&quot;*, *&quot;tolerance of drought
+   or salty soil&quot;*, *&quot;losing part of a community&#x27;s heritage.&quot;*
+3. Storage alone is not enough: regular germination testing, careful
+   growing-out for fresh stock, and duplicate packets at a second site.
+   Evidence: *&quot;staff must test samples regularly&quot;*, *&quot;grown out to produce
+   fresh stock&quot;*, *&quot;Duplicate packets are also kept at a second site.&quot;*
+4. Conclusion: insurance only if actively maintained.
+   Evidence: *&quot;a seed bank is a form of insurance, but only if the collection
+   is actively maintained.&quot;*
+
+**Model summary (58 words)**
+
+&gt; Seed banks store cleaned, dried seeds from wild plants and traditional crop
+&gt; varieties in cold rooms, where they can survive for decades. Keeping old
+&gt; varieties preserves disease resistance, traits for a changing climate, and
+&gt; local heritage. However, collections need regular germination testing,
+&gt; careful regrowing, and duplicate storage, so a seed bank works as insurance
+&gt; only when actively maintained.
+
+## Task 2 — Multiple Choice, Multiple Answers (repair café)
+
+**Correct: A, C and E.**
+
+- **A — Correct.** Evidence: *&quot;visitors sit beside the volunteer and learn
+  simple skills, like replacing a plug or patching a seam, so they feel more
+  confident trying at home.&quot;*
+- **B — Incorrect (contradicted).** Evidence: *&quot;Sometimes a part has to be
+  ordered, so the visitor takes the item home and returns next month.&quot;*
+- **C — Correct.** Evidence: *&quot;many items stay in use for longer instead of
+  being thrown away.&quot;*
+- **D — Incorrect (contradicted).** Evidence: *&quot;visitors pay for any new
+  parts themselves.&quot;*
+- **E — Correct.** Evidence: *&quot;Neighbours who would never normally meet end
+  up talking over a broken toaster.&quot;*
+
+Scoring note: in PTE this task uses negative marking — a wrong selection
+cancels a correct one, so students should only choose options they are sure
+were mentioned.
+
+## Task 3 — Fill in the Blanks (museum photographs)
+
+1. **fragile** — *&quot;Fragile images were placed in acid-free sleeves before
+   scanning.&quot;*
+2. **humidity** — *&quot;high humidity encourages mould to grow on paper.&quot;*
+3. **catalogue** — *&quot;each file is linked to a catalogue record describing the
+   people, place, and date shown.&quot;* (British spelling, as spoken in a
+   British-English recording; accept only this spelling in class marking
+   unless you tell students otherwise.)
+4. **volunteers** — *&quot;Volunteers help to transcribe the handwritten notes on
+   the back of each photograph.&quot;* (Plural — the final **-s** matters.)
+5. **master** — *&quot;the master files are backed up in two separate
+   locations.&quot;*
+
+## Task 4 — Highlight Correct Summary (oyster reefs)
+
+**Correct: B.**
+
+Evidence for B: *&quot;slow down small waves&quot;*, *&quot;shelter to young fish and
+crabs&quot;*, *&quot;the bay became slightly clearer&quot;*, *&quot;cannot stop a major storm&quot;*,
+*&quot;Survival has been best where the water is clean.&quot;*
+
+- **A — Incorrect.** Contradicts the recording twice: *&quot;cannot stop a major
+  storm&quot;* and *&quot;nobody is harvesting the oysters to sell.&quot;*
+- **C — Incorrect.** The project did not fail or get abandoned; the town
+  *&quot;has also worked to reduce pollution&quot;* and the lesson is *&quot;modest but
+  encouraging.&quot;*
+- **D — Incorrect.** Overstates the claim. The speaker warns the team is
+  *&quot;careful not to overstate the results&quot;* and never recommends reefs
+  everywhere or claims they prevent all flooding.
+
+## Task 5 — Multiple Choice, Single Answer (library fines)
+
+**Correct: B — the fines were keeping readers away.**
+
+Evidence: *&quot;What they did do was keep people away&quot;*, *&quot;some borrowers simply
+stopped visiting altogether&quot;*, and *&quot;punishing exactly the readers we most
+wanted to welcome.&quot;*
+
+- **A — Incorrect (opposite).** *&quot;They raised very little money.&quot;*
+- **C — Incorrect.** Reminders continue: *&quot;We still send reminders.&quot;*
+- **D — Incorrect.** Books still come back: *&quot;most books still come back on
+  time&quot;*; only lost books must be paid for.
+
+## Task 6 — Select Missing Word (bicycle chain)
+
+**Correct: A — slowly.**
+
+Full ending: *&quot;…the chain will shift smoothly and wear out much more
+**slowly**.&quot;*
+
+Evidence from context: the whole recording contrasts a well-kept chain with
+one that *&quot;squeaks and stretches faster&quot;*, so the benefit of correct
+lubrication is slower wear. &quot;Loudly&quot;, &quot;brightly&quot; and &quot;suddenly&quot; do not fit
+the meaning of *wear out much more ___*.
+
+## Task 7 — Highlight Incorrect Words (observatory)
+
+**Five altered words — displayed word → word actually spoken:**
+
+1. **wet → dry** — *&quot;built on a dry plateau&quot;*
+2. **high → low** — *&quot;low humidity give astronomers more usable nights&quot;*
+3. **bright → faint** — *&quot;track faint objects that are invisible to the naked
+   eye&quot;*
+4. **hospital → school** — *&quot;reserved for school visits&quot;*
+5. **sunrise → midnight** — *&quot;switch off decorative lighting after
+   midnight&quot;*
+
+Scoring note: in PTE, highlighting a correct word loses a mark, so students
+should click only words they clearly heard differently.
+
+## Task 8 — Write From Dictation
+
+Exact sentences (capital letter and final full stop shown as typed;
+spelling and exact word forms are what earn marks):
+
+1. **The library will extend its opening hours during the examination
+   period.**
+2. **Students must submit the final assignment before noon on Friday.**
+3. **The new laboratory contains equipment for measuring air quality in
+   classrooms.**
+4. **Regular exercise can improve concentration as well as physical health.**
+5. **The researchers recorded changes in temperature across three coastal
+   regions.**
+
+Watch-fors: plural endings in *hours*, *classrooms*, *researchers*,
+*changes*, *regions*; the spelling of *laboratory* and *examination*.
+</pre></details>
+</main><footer>ScoreCraft Academy — original listening material by Zeeshan Ahmed &amp; Mohammed Akil. Not affiliated with IELTS/Pearson. Band/score is an estimate.</footer>
+<script>
+const ANSWERS={"1": ["Seed banks store cleaned dried seeds in cold rooms where they survive for decades preserving disease resistance climate traits and heritage but need testing regrowing and duplicate storage so insurance only when actively maintained"], "2": ["A C E", "ACE", "A, C, E", "A C and E"], "3": ["fragile"], "4": ["humidity"], "5": ["catalogue"], "6": ["volunteers"], "7": ["master"], "8": ["B A restored reef slows small waves, shelters young sea life and slightly clears water, but cannot stop major storms and works best where water quality is protected"], "9": ["B The fines were keeping readers away"], "10": ["A slowly"], "11": ["dry low faint school midnight", "dry, low, faint, school, midnight"], "12": ["The library will extend its opening hours during the examination period"], "13": ["Students must submit the final assignment before noon on Friday"], "14": ["The new laboratory contains equipment for measuring air quality in classrooms"], "15": ["Regular exercise can improve concentration as well as physical health"], "16": ["The researchers recorded changes in temperature across three coastal regions"]};
+const aud=document.getElementById('aud'),timer=document.getElementById('timer');
+aud.addEventListener('timeupdate',()=>{const s=Math.floor(aud.currentTime);timer.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');});
+const norm=s=>(s||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+function bandFor(score,total){const r=score/total;if(total===40){if(score>=39)return'Band 9.0';if(score>=37)return'Band 8.5';if(score>=35)return'Band 8.0';if(score>=32)return'Band 7.5';if(score>=30)return'Band 7.0';if(score>=26)return'Band 6.5';if(score>=23)return'Band 6.0';if(score>=18)return'Band 5.5';if(score>=16)return'Band 5.0';if(score>=13)return'Band 4.5';return'Band 4.0 or below';}return Math.round(r*100)+'% — keep drilling, wax on wax off.';}
+function submitTest(){let score=0;const total=Object.keys(ANSWERS).length;
+for(const n in ANSWERS){let val='';const inp=document.getElementById('q'+n);
+if(inp)val=inp.value;else{const sel=document.querySelector('input[name="q'+n+'"]:checked');val=sel?sel.value:'';}
+const ok=(n==='1')?(val.trim().split(/\s+/).filter(Boolean).length>=50&&val.trim().split(/\s+/).filter(Boolean).length<=70):ANSWERS[n].some(a=>norm(a)===norm(val));if(ok)score++;
+const wrap=document.getElementById('wrap'+n),fb=document.getElementById('fb'+n);
+wrap.classList.add(ok?'right':'wrong');fb.textContent=(n==='1')?(ok?'✓ 50–70 words — now compare with the model summary below':'✗ Aim for 50–70 words, then compare with the model below'):(ok?'✓ Correct':'✗ Answer: '+ANSWERS[n][0]);fb.style.color=ok?'#177245':'#b42318';}
+document.getElementById('result').style.display='block';
+document.getElementById('score').textContent=score+' / '+total;
+document.getElementById('band').textContent='Estimated '+bandFor(score,total);
+document.getElementById('transcriptBox').style.display='block';
+document.getElementById('result').scrollIntoView({behavior:'smooth'});}
+</script></body></html>
